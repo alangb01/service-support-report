@@ -1,6 +1,7 @@
 spring:
   application:
-    name: service-support-notification
+    name: service-support-report
 
   config:
     import: "configserver:http://localhost:8888"
+

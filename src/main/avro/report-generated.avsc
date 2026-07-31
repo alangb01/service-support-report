@@ -1,0 +1,78 @@
+{
+  "type": "record",
+  "namespace": "pe.nom.charlygastelo.app.shared.avro",
+  "name": "ReportGeneratedEvent",
+  "fields": [
+    { "name": "customerId", "type": "string" },
+    { "name": "timestamp", "type": "string" },
+    {
+      "name": "summary",
+      "type": {
+        "type": "record",
+        "name": "CustomerSummary",
+        "fields": [
+          {
+            "name": "accounts",
+            "type": {
+              "type": "array",
+              "items": {
+                "type": "record",
+                "name": "Account",
+                "fields": [
+                  { "name": "id", "type": "string" },
+                  { "name": "customerId", "type": "string" },
+                  { "name": "balance", "type": "double" }
+                ]
+              }
+            }
+          },
+          {
+            "name": "cards",
+            "type": {
+              "type": "array",
+              "items": {
+                "type": "record",
+                "name": "Card",
+                "fields": [
+                  { "name": "id", "type": "string" },
+                  { "name": "customerId", "type": "string" },
+                  { "name": "creditLimit", "type": "double" }
+                ]
+              }
+            }
+          },
+          {
+            "name": "credits",
+            "type": {
+              "type": "array",
+              "items": {
+                "type": "record",
+                "name": "Credit",
+                "fields": [
+                  { "name": "id", "type": "string" },
+                  { "name": "customerId", "type": "string" },
+                  { "name": "debt", "type": "double" }
+                ]
+              }
+            }
+          },
+          {
+            "name": "wallets",
+            "type": {
+              "type": "array",
+              "items": {
+                "type": "record",
+                "name": "Wallet",
+                "fields": [
+                  { "name": "id", "type": "string" },
+                  { "name": "customerId", "type": "string" },
+                  { "name": "balance", "type": "double" }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
