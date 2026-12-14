@@ -21,8 +21,7 @@ public class BeanConfig {
                 accountRepository,
                 cardRepository,
                 creditRepository,
-                movementRepository,
-                yankiRepository
+                movementRepository
         );
     }
 }

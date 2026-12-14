@@ -10,7 +10,7 @@ import pe.nom.charlygastelo.app.reportservice.domain.model.*;
 import pe.nom.charlygastelo.app.reportservice.domain.port.ReportUseCasePort;
 
 @RestController
-@RequestMapping("/reports")
+@RequestMapping("/api/reports")
 @SecurityRequirement(name = "bearerAuth")
 @RequiredArgsConstructor
 @Slf4j

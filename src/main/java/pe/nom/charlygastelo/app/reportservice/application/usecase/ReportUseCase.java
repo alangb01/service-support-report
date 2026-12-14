@@ -1,7 +1,7 @@
 package pe.nom.charlygastelo.app.reportservice.application.usecase;
 
 import java.util.List;
-import org.springframework.stereotype.Service;
+import org.springframework.stereotype.Component;
 import io.reactivex.rxjava3.core.Flowable;
 import io.reactivex.rxjava3.core.Single;
 import lombok.RequiredArgsConstructor;
@@ -10,7 +10,7 @@ import pe.nom.charlygastelo.app.reportservice.domain.model.*;
 import pe.nom.charlygastelo.app.reportservice.domain.port.*;
 
 
-@Service
+@Component
 @RequiredArgsConstructor
 @Slf4j
 public class ReportUseCase implements ReportUseCasePort {
@@ -19,7 +19,6 @@ public class ReportUseCase implements ReportUseCasePort {
     private final CardRepositoryPort cardRepository;
     private final CreditRepositoryPort creditRepository;
     private final MovementRepositoryPort movementRepository;
-    private final YankiRepositoryPort walletRepository;
 
     @Override
     public Flowable<Movement> latestMovements(String productType, String productId) {
