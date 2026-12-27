@@ -1,6 +1,10 @@
 spring:
   application:
     name: service-support-report
+
+security:
+  jwt:
+    public-key: classpath:publicKey.pem
 #
 #  config:
 #    import: "configserver:http://localhost:8888"

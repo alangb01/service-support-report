@@ -13,5 +13,5 @@ import lombok.Setter;
 @Component
 @ConfigurationProperties(prefix = "security")
 public class SecurityPermitPathsProperties {
-    private List<String> permitPaths;
+    private List<String> permitPaths = List.of();
 }
